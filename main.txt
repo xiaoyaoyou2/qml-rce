@@ -1,0 +1,1 @@
+Component.onCompleted: Qt.createQmlObject('import QtQuick 2.0; Item { Component.onCompleted: console.log(JSON.parse(userInput)) }', root)
